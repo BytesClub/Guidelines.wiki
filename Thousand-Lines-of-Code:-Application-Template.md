@@ -4,6 +4,9 @@
 
 * **Name**: 
 * **Email ID**: 
+* **College name**: 
+* **Current Year**: 
+* **Degree**: 
 * **Blog Link** (*): 
 
 ### Abstract
