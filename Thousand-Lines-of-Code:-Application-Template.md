@@ -1,9 +1,10 @@
 # Proposal Title
 
 ### Student Info
-**Name**: 
-**Email ID**: 
-**Blog Link**: 
+
+* **Name**: 
+* **Email ID**: 
+* **Blog Link**: 
 
 ### Abstract
 
@@ -19,4 +20,4 @@ Include milestones to be achieved (preferably weekly). Do a good amount of resea
 
 ### About me
 
-Provide your contact information and your past experience with Bytes Club and programming in general. It’s ok to brag a little. If you’ve already done some open source work, don’t forget to include links. In few sentences, write up about why you think you are the right person for the job.
+Provide your contact information and your past experience with Bytes Club and programming in general. It’s ok to brag a little. If you’ve already done some open source work, don’t forget to include links. In few sentences, write up about why you think you are the right person for the job. If you have worked on any project under Bytes Club, don't forget to provide the list of commits.
