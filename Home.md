@@ -1,1 +1,1 @@
-Welcome to the Bytes Club Guidlines wiki!
+Welcome to the Bytes Club Guidleines wiki!
